@@ -1,0 +1,9 @@
+Cleaning Activity,Details
+Original dataset rows,1470
+Final dataset rows,1470
+Original dataset columns,35
+Final dataset columns,35
+Constant columns removed (verified),"EmployeeCount, Over18, StandardHours"
+Generated columns present,"Age_Group, Education_Level, Experience_Group"
+Missing cells in final dataset,0
+Duplicate rows in final dataset,0
